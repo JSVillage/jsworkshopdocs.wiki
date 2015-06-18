@@ -21,6 +21,10 @@ Learn the fundamentals of Javascript programming. A well written book that is ap
 
 A guided tour through Javascript fundamentals. This may be useful if you've never programmed before and you need a place to get started.
 
+[You Don't Know JavaScript](https://github.com/getify/You-Dont-Know-JS) (Book: Intermediate)
+
+A book series (free on github) that provides a deep dive into the core mechanisms of JavaScript.
+
 ## Learning Node.js
 
 [Nodeschool](http://nodeschool.io/) (Tutorial: Basic - Advanced)
