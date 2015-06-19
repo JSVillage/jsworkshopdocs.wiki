@@ -1,5 +1,5 @@
 # Resources
-Here are some resources you may find useful for coding Javascript.
+Here are some resources you may find useful for coding JavaScript.
 
 ## Community
 
@@ -11,15 +11,19 @@ Stay in touch with the community between events. Get help from other people on y
 
 We'd love to hear from you! Please take some time to fill out a feedback form and let us know how the group is working out for you.
 
-## Learning Javascript
+## Learning JavaScript
 
-[Eloquent Javascript](http://eloquentjavascript.net/) (Book: Basic - Intermediate)
+[Eloquent JavaScript](http://eloquentjavascript.net/) (Book: Basic - Intermediate)
 
-Learn the fundamentals of Javascript programming. A well written book that is approachable but gives lasting insights.
+Learn the fundamentals of JavaScript programming. A well written book that is approachable but gives lasting insights.
+
+[Eloquent JavaScript - the Annotated Version](https://watchandcode.com/courses/eloquent-javascript-the-annotated-version)(Annotation: Basic - Intermediate)
+
+This is an annotated version of the second edition of Eloquent JavaScript
 
 [Codecademy](http://www.codecademy.com/tracks/javascript) (Tutorial: Basic)
 
-A guided tour through Javascript fundamentals. This may be useful if you've never programmed before and you need a place to get started.
+A guided tour through JavaScript fundamentals. This may be useful if you've never programmed before and you need a place to get started.
 
 [You Don't Know JavaScript](https://github.com/getify/You-Dont-Know-JS) (Book: Intermediate)
 
