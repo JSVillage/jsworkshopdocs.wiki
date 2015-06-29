@@ -12,6 +12,9 @@ Stay in touch with the community between events. Get help from other people on y
 We'd love to hear from you! Please take some time to fill out a feedback form and let us know how the group is working out for you.
 
 ## Learning JavaScript
+[JavaScript](https://www.javascript.com/) (Tutorial: Basic)
+
+Learn JavaScript and stay connected with the latest news created and curated by the JavaScript community.
 
 [Eloquent JavaScript](http://eloquentjavascript.net/) (Book: Basic - Intermediate)
 
