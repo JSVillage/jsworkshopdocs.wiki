@@ -24,6 +24,10 @@ Learn the fundamentals of JavaScript programming. A well written book that is ap
 
 This is an annotated version of the second edition of Eloquent JavaScript
 
+[Speaking JavaScript](http://speakingjs.com/) (Book: Intermediate)
+
+"The book’s target audience is programmers who want to learn JavaScript quickly and properly, and JavaScript programmers who want to deepen their skills and/or look up specific topics."
+
 [Codecademy](http://www.codecademy.com/tracks/javascript) (Tutorial: Basic)
 
 A guided tour through JavaScript fundamentals. This may be useful if you've never programmed before and you need a place to get started.
