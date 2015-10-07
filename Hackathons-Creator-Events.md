@@ -2,7 +2,8 @@ This is a resource for JS Workshop members to find upcoming hackathons and creat
 
 # Events
 
+October 25 – 31, 2015 - [Pro Bono Week](https://cohoots.com/cohoots-foundation/pro-bono-week1/)
+
 November 20-22 - [Startup Weekend](http://www.up.co/communities/usa/phoenix/startup-weekend/6726)
 
 February 22-26 - [Startup Week 2016](http://phxstartupweek.com/)
-
